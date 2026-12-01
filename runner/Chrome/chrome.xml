@@ -1,0 +1,14 @@
+<suite name="Automation Exercise test cases">
+    <test name="Regression test cases">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="Test.TestCycle">
+                <methods>
+                    <include name="test"/>
+                </methods>
+            </class>
+
+        </classes>
+    </test>
+
+</suite>
